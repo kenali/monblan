@@ -27,7 +27,7 @@ export function RootLayout({ children }) {
         aria-hidden="true"
       >
         <path
-          fill="#197963"
+          fill="#075a61"
           d="M220 300H50C20 270 0 220 20 170C45 110 110 130 140 80C170 30 190 10 220 0V300Z"
         />
         <path
