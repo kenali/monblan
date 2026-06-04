@@ -1,8 +1,10 @@
 import { GalleryItem } from "./GalleryItem";
 
+const imagePath = (name) => `${import.meta.env.BASE_URL}images/${name}`;
+
 const items = [
   {
-    img: "/images/img1.png",
+    img: imagePath("img1.png"),
     title: "Today",
     date: new Date(2016, 7, 9),
     description: "Image upload",
@@ -10,7 +12,7 @@ const items = [
     stats: { likes: 128, comments: 31, views: 67, downloads: 22 },
   },
   {
-    img: "/images/img2.png",
+    img: imagePath("img2.png"),
     title: "Last Night",
     date: new Date(2016, 7, 7),
     description: "Summer vibes",
@@ -18,7 +20,7 @@ const items = [
     stats: { likes: 94, comments: 14, views: 52, downloads: 16 },
   },
   {
-    img: "/images/img3.png",
+    img: imagePath("img3.png"),
     title: "Morning",
     date: new Date(2016, 6, 29),
     description: "Coffee moment",
@@ -26,7 +28,7 @@ const items = [
     stats: { likes: 210, comments: 48, views: 92, downloads: 30 },
   },
   {
-    img: "/images/img4.png",
+    img: imagePath("img4.png"),
     title: "Work mode",
     date: new Date(2016, 8, 12),
     description: "Productivity",
@@ -34,7 +36,7 @@ const items = [
     stats: { likes: 182, comments: 37, views: 79, downloads: 28 },
   },
   {
-    img: "/images/img5.png",
+    img: imagePath("img5.png"),
     title: "Travel",
     date: new Date(2016, 5, 18),
     description: "New places",
@@ -42,7 +44,7 @@ const items = [
     stats: { likes: 256, comments: 60, views: 121, downloads: 45 },
   },
   {
-    img: "/images/img6.png",
+    img: imagePath("img6.png"),
     title: "Evening",
     date: new Date(2016, 7, 25),
     description: "City lights",
@@ -50,7 +52,7 @@ const items = [
     stats: { likes: 172, comments: 22, views: 68, downloads: 21 },
   },
   {
-    img: "/images/img7.png",
+    img: imagePath("img7.png"),
     title: "Friends",
     date: new Date(2016, 6, 13),
     description: "Weekend fun",
@@ -58,7 +60,7 @@ const items = [
     stats: { likes: 199, comments: 27, views: 88, downloads: 34 },
   },
   {
-    img: "/images/img8.png",
+    img: imagePath("img8.png"),
     title: "Design",
     date: new Date(2016, 8, 2),
     description: "Inspiration",
@@ -66,7 +68,7 @@ const items = [
     stats: { likes: 143, comments: 19, views: 58, downloads: 18 },
   },
   {
-    img: "/images/img9.png",
+    img: imagePath("img9.png"),
     title: "Nature",
     date: new Date(2016, 7, 1),
     description: "Green space",

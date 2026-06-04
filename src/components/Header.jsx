@@ -3,6 +3,8 @@ import "react-datepicker/dist/react-datepicker.css";
 
 import { Grid, List } from "lucide-react";
 
+const logoUrl = `${import.meta.env.BASE_URL}images/logo.png`;
+
 export function Header({
   view,
   setView,
@@ -17,7 +19,7 @@ export function Header({
       <div className="flex items-center justify-between mb-6">
         <div className="logo-mark">
           <img
-            src="/images/logo.png"
+            src={logoUrl}
             alt="Logo"
             className="relative z-10 w-16 h-16 object-contain"
           />
