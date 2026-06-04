@@ -91,17 +91,28 @@ export function Gallery({ view, dateFrom, dateTo }) {
           No items found for the selected date range.
         </div>
       ) : (
-        <div
-          className={`${
-            view === "grid"
-              ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
-              : "flex flex-col gap-6"
-          }`}
-        >
-          {filteredItems.map((item, i) => (
-            <GalleryItem key={i} item={item} view={view} />
-          ))}
-        </div>
+        <>
+          <div
+            className={`${
+              view === "grid"
+                ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+                : "flex flex-col gap-6"
+            }`}
+          >
+            {filteredItems.map((item, i) => (
+              <GalleryItem key={i} item={item} view={view} />
+            ))}
+          </div>
+
+          <div className="flex justify-center pt-8 pb-10">
+            <button
+              type="button"
+              className="min-w-[128px] rounded-full border border-gray-400 px-8 py-2 text-xs font-semibold uppercase text-gray-500 transition hover:border-gray-600 hover:text-gray-700"
+            >
+              Load More
+            </button>
+          </div>
+        </>
       )}
     </div>
   );
