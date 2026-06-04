@@ -107,7 +107,7 @@ export function Gallery({ view, dateFrom, dateTo }) {
           <div className="flex justify-center pt-8 pb-10">
             <button
               type="button"
-              className="min-w-[128px] rounded-full border border-gray-400 px-8 py-2 text-xs font-semibold uppercase text-gray-500 transition hover:border-gray-600 hover:text-gray-700"
+              className="min-w-[128px] cursor-pointer rounded-full border border-gray-400 px-8 py-2 text-xs font-semibold uppercase text-gray-500 transition hover:border-gray-600 hover:text-gray-700"
             >
               Load More
             </button>
